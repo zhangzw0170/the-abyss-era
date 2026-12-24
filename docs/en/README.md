@@ -71,6 +71,14 @@ In [reply 52195402](https://www.nmbxd1.com/t/51250469?page=8) the author strongl
 4. **A narrowing window.** Round trips in the new region get harder. The observatory gives repeatable warnings. Evacuate, stay, or seal away a set of old machines.
 5. **Something you left behind.** That slow production line could make the part the other side needs. If you kept it, start it up. If you scrapped it, rebuild from wreckage and an archived recipe.
 
+I think this moment would be most unsettling on Peaceful. The sun comes up. Another crop of wheat is ready. The factory broke its production record overnight. The observatory prints a fresh chart. There’s one fewer star you can visit and still make it home.
+
+**Every measure of your civilization’s progress is improving. Only its future is slipping away.**
+
+The shipyard still has a stockpile of material from home. Set it aside for spare parts and you can live comfortably for years. To catch the next launch window, you’ll have to feed it all into the old production line and run it flat out until dawn.
+
+**Would you trade a future among the stars for security here and now, or stake everything on one last burst of production for the freedom to leave?**
+
 When players read the eighth edition, I hope they remember a decision they made hours ago.
 
 ## II. What might stay constant?
