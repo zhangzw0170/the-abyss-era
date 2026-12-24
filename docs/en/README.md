@@ -151,6 +151,39 @@ Multiplayer crews can split observation, piloting, EVA and logging. When two pla
 - **Inside, by explicit choice.** A separate campaign lets you remember where a closed route once led and which factory upgrade made you dependent on staying. Historical records can preserve the original Solar System geography.
 - **Migration before closure.** In a new solo world or a group campaign, give advance warning and time to move families, equipment or archives. Both sides get a complete story.
 
+#### Local and global modes
+
+**Design.** The same natural laws apply in both modes, including on Peaceful. The choice at world creation determines how far the effects reach and how much warning you get.
+
+- **Local (default).** Only exploration inside the designated anomalous system counts. Only Abyssal materials within that system change. Your production lines back home and your existing routes keep working.
+- **Global (opt-in).** Home is on the map too. Every player’s exploration affects Abyssal materials across the save, right down to the first Abyssal iron ingot you locked away hundreds of days ago. Ordinary iron stays the same.
+
+**In local mode, research comes easily.** A few trials unlock efficient engines and long-range ore scanners. You can assay the ingot in your hand and spot a rich deposit nearby. The panel hides the system-wide concentration, its history and the impact of a proposed trip on your stockpile. When the next unlock takes just one sample from a new mining district, why stay home? A careful player can keep testing the same ingot in storage and record the readings in a book.
+
+**In global mode, you can see the cost before you leave.** Borrow the layout of Unbound’s navigation panel and add a resource overlay to the star chart. Plot a survey route to see how many new chunks you expect to visit, how much ore you might find, and how much crossing-grade material you could still refine from the entire stockpile when you get back. Hover over a different route to compare forecasts. More of the map fills in. Fewer stars remain within reach.
+
+**A curve to playtest.** Abyssal iron starts at a concentration of 0.99 in the first chunk. Every 10 chunks of exploration radius lowers the concentration throughout the affected area by 0.01, down to a floor of 0.10.
+
+| Exploration radius in chunks | 0 | 10 | 20 | 880 | 890 and up |
+|---|---|---|---|---|---|
+| Abyssal iron concentration | 0.99 | 0.98 | 0.97 | 0.11 | 0.10 |
+
+To tie the cost to total area explored, one option is to count distinct chunks players have entered (`N`) and use the radius of an equivalent square, `r = floor((√N − 1) / 2)`. Exploring a 21 × 21 square around the starting chunk gives a radius of 10. A chunk visited by multiple players counts once. World pregeneration, longer render distances and repeat trips cost nothing.
+
+**At 0.10, Abyssal iron still keeps the factories running, but no amount of it can be refined into crossing-grade material.** In this version of the Eternity ship design, the yard must refine one final batch on site as it seals the hull. Once you hit the floor, you can still unlock the plans, but you can never finish another Eternity ship. Ships already in service have cleared that step.
+
+Other resources could fill the same role. The reading that some ore may once have been human could inspire a darker, separately enabled storyline involving villagers.
+
+Same vein, same evening. In global mode, a message arrives from the yard just before the survey crew sets out.
+
+> Hold position. One more chunk and we can’t seal the hull of the Eternity ship.
+
+In local mode, you bring back the last sample. An advancement pops up in the corner of the screen.
+
+> Blueprint unlocked — Eternity ship
+
+You race back to the yard. Last night you made a prototype hull plate. Today you can’t make a single one.
+
 ### 2. Playing two civilizations alone
 
 **Design.** Stay with one investigator and piece together the other side from wreckage, samples and missing pages. Or switch between two characters with separate inventories, tasks and research. You can know both halves of a solution and still need to deliver physical evidence.
