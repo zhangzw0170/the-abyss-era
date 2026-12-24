@@ -153,7 +153,7 @@ Multiplayer crews can split observation, piloting, EVA and logging. When two pla
 
 #### Local and global modes
 
-**Design.** The same natural laws apply in both modes, including on Peaceful. The choice at world creation determines how far the effects reach and how much warning you get.
+**Design.** The same natural laws apply in both modes. The choice at world creation determines how far the effects reach and how much warning you get. Difficulty can affect how hard it is to explore the Abyss or build an Eternity ship, with the full experience available on Peaceful.
 
 - **Local (default).** Only exploration inside the designated anomalous system counts. Only Abyssal materials within that system change. Your production lines back home and your existing routes keep working.
 - **Global (opt-in).** Home is on the map too. Every player’s exploration affects Abyssal materials across the save, right down to the first Abyssal iron ingot you locked away hundreds of days ago. Ordinary iron stays the same.
