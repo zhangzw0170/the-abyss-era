@@ -186,6 +186,17 @@ In local mode, you bring back the last sample. An advancement pops up in the cor
 
 You race back to the yard. Last night you made a prototype hull plate. Today you can’t make a single one.
 
+#### Two tech trees, one lathe
+
+**Design.** In local mode, you can research both tech trees at once. Factory space and power are limited, and keeping the settlement’s air, water and transport systems running takes a steady supply of materials.
+
+- **Replicate native materials.** Research takes time and the first machines are slow. Reinvest those precious first batches in more replicators and you may eventually supply the whole settlement while keeping a workshop that can repair its own equipment on a voyage to the stars.
+- **Mass-produce Abyssal materials.** Production ramps up quickly enough to cover today’s shortfall. Every line you convert lets you repair more equipment today and leaves you with fewer machines capable of building the next native replicator tomorrow.
+
+Reload your save from the day before you dismantled the old line. You know exactly which hull plate it could make someday. You also know the oxygen plant will run out of spare parts by morning. You can pursue both paths, but tonight they need the same lathe.
+
+**When players know the whole history and still find themselves compelled to repeat it, the mod has succeeded as a story.**
+
 #### Where will you make your home before the crossing closes?
 
 **Design.** Local and global modes set the reach of resource changes. Inside and outside determine which side of the boundary you experience closure from. Mix and match them. Start after closure to play either side directly, or start earlier and choose where to settle through play.
