@@ -113,6 +113,14 @@ Choose consistent outcomes for a given scenario. Let evidence settle a mechanic 
 
 The Ambassador’s grade could set the number of items attached at once or the safe acceleration limit. Basic propulsion covers short trips. Give players a slow way home.
 
+#### What ties you to the world you came from?
+
+**Design.** A connection can help you find your way home. Sever it for a burst of speed and you have one fewer anchor to guide you back.
+
+- **People.** An Unbound add-on could use your standing with each civilization to decide who answers a call. A photograph with an NPC ties that relationship to one person on one particular day.
+- **Time and place.** Think of armor you’ve worn for hundreds of days or blocks you placed near your first spawn or the world spawn. The closer you built to where you started, the more reason to take a plank from that first shelter aboard.
+- **Firsts and one of a kind.** Remember the actual items involved in earning advancements. Your first crafting table, wooden pick, diamond, enchanted book and ender pearl. The one and only dragon egg. The ten obsidian blocks in your first Nether portal all witnessed the same crossing.
+
 ### 2. Planning the return
 
 **Design.** Choose backups before leaving, compare instruments and crew on the way down, then decide whether the last cargo slot is worth the return margin. Electronic readings drift while a mechanical backup still works. An hourglass, a watch log and a card game offer independent checks. Solo players get a crewmate with fixed rules or a test rig.
@@ -123,7 +131,17 @@ The first full hold seals the haul for that voyage. Come back early or save a sl
 
 **Design.** Keep the public instructions, field notes and historical record side by side. First you learn that a part is reliable. Later you learn how often someone must confirm it. Eventually you wonder if the observer helps keep it working.
 
-Knowledge unlocks procedures and can make certain states harder to sustain. Memory changes affect character abilities, readings and recipe hints. Leave handwritten notes alone. Build puzzles around the fact that the person at the keyboard remembers. Warn before permanent changes and offer another path.
+#### The last advancement
+
+**Design.** Keep two lists tailored to the modpack, one for attainable advancements and one for unlockable crafting recipes. The instant both lists are complete, the passage through the Abyss to the stars beyond closes for good.
+
+Before closure, you can erase part of your character’s memory to seal away a set of advancements and recipes, buying time for another voyage. You can unlock them again through play, taking another step toward closure with each rediscovery. Keep your handwritten notes. Once the passage closes, forgetting can’t reopen it.
+
+If you seal away a shared experience, an entire civilization that once welcomed you as an ally may treat you as a stranger again. Preview the abilities and relationships at risk before confirming. Leave another way forward if a crucial skill is lost.
+
+You still have the photograph. The next time you dock, the person standing beside you in it walks up and asks your name.
+
+**When you finally know everything about this world, you belong to it forever.**
 
 ### 4. Where did this part come from?
 
