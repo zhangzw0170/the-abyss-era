@@ -184,6 +184,23 @@ In local mode, you bring back the last sample. An advancement pops up in the cor
 
 You race back to the yard. Last night you made a prototype hull plate. Today you can’t make a single one.
 
+#### Where will you make your home before the crossing closes?
+
+**Design.** Local and global modes set the reach of resource changes. Inside and outside determine which side of the boundary you experience closure from. Mix and match them. Start after closure to play either side directly, or start earlier and choose where to settle through play.
+
+While the last freighters can still make round trips, you could keep the yard at home and build an Eternity ship while the materials hold out. Or ship the old production line and a group of settlers beyond the boundary. Repair a ship with local supplies before the last freighter arrives and the settlement can support itself. Stay there and become the first generation of the outside civilization. If you’ve made a home on both sides, you can keep playing both characters after closure as described below.
+
+**Discover the rules one at a time.** The first time you retest a stored ingot, the log records two readings. Have the crew run familiar routes for a while, then send scouts into new chunks. Compare the two sets of readings to earn the entry “Exploration changes stockpiled materials.” In local mode you still have to estimate how much leeway you have. The rules apply even when the log is blank.
+
+**What if you knew all this on day one?** Replay the same scenario under the same rules. Go from memory or consult the field notes you unlocked last time. Knowledge carries over. Ships, supplies and research progress start fresh. Anyone who works it out early can take these branches on a first playthrough.
+
+- **Stay inside.** Last time, the search for one final research sample cost you the chance to seal the hull. This time you salvage an equivalent sample from a wreck on a familiar route. Those last few uncharted chunks can wait until the Eternity ship launches.
+- **Leave early.** Last time, you spent three hundred days broadcasting from home after the crossing closed. This time you know which frequency the home port will use. You save a cargo slot for a receiver.
+
+On your first run, you sat by the radio for three hundred days. Nobody answered. On your second, a familiar call sign comes through the speaker.
+
+This time, it’s your turn to answer.
+
 ### 2. Playing two civilizations alone
 
 **Design.** Stay with one investigator and piece together the other side from wreckage, samples and missing pages. Or switch between two characters with separate inventories, tasks and research. You can know both halves of a solution and still need to deliver physical evidence.
