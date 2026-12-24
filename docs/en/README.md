@@ -158,7 +158,7 @@ Multiplayer crews can split observation, piloting, EVA and logging. When two pla
 **Save protection.** Let choices carry consequences while respecting the time players have invested in their world. Before enabling any mechanic that could cause lasting, irreversible changes, give players a clear warning and a reliable way to protect their save.
 
 - **Local (default).** Only exploration inside the designated anomalous system counts. Only Abyssal materials within that system change. Your production lines back home and your existing routes keep working.
-- **Global (opt-in).** Home is on the map too. Every player’s exploration affects Abyssal materials across the save, right down to the first Abyssal iron ingot you locked away hundreds of days ago. Ordinary iron stays the same.
+- **Global (opt-in).** Home is on the map too. Every player’s exploration affects Abyssal materials across the save, right down to the first Abyssal iron ingot you locked away hundreds of days ago. Exploration alone leaves ordinary iron unchanged.
 
 **In local mode, research comes easily.** A few trials unlock efficient engines and long-range ore scanners. You can assay the ingot in your hand and spot a rich deposit nearby. The panel hides the system-wide concentration, its history and the impact of a proposed trip on your stockpile. When the next unlock takes just one sample from a new mining district, why stay home? A careful player can keep testing the same ingot in storage and record the readings in a book.
 
@@ -196,6 +196,16 @@ You race back to the yard. Last night you made a prototype hull plate. Today you
 Reload your save from the day before you dismantled the old line. You know exactly which hull plate it could make someday. You also know the oxygen plant will run out of spare parts by morning. You can pursue both paths, but tonight they need the same lathe.
 
 **When players know the whole history and still find themselves compelled to repeat it, the mod has succeeded as a story.**
+
+#### Erosion or evolution?
+
+**Design.** The area explored determines how much crossing-grade material you can refine from Abyssal iron. The relative progress of the two tech trees determines how much of each block belongs to the Abyss. If Abyssal technology stays ahead, even native machinery sealed away in storage gradually changes. Once every block in the affected area is more Abyssal than native, the yard can no longer build new Eternity ships, even if the ore still meets the purity requirement.
+
+Those hoping to return to the stars call it erosion. Those raising the next generation in the Abyss might remember it as evolution.
+
+You kept the survey crews on familiar routes. You never dismantled that first production line. Then one day you pry up the very first brick you laid when you built the factory and put it in the scanner.
+
+**The factory is still there. Every block it’s built from now belongs to another universe.**
 
 #### Where will you make your home before the crossing closes?
 
